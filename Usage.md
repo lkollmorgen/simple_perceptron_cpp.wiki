@@ -21,6 +21,8 @@ Here's how you create and instance of the perceptron class and get the party sta
 ```
 Perceptron p = Perceptron(data_path, number_of_epochs, verbosity, rows(optional), columns(optional))
 ```
-__data_path__ (string) - the path to your data
-__number_of_epochs__ (int) - number of epochs
-__verbosity__ (bool) - 0 = non-verbose, 1 = verbose 
+- __data_path__ (string) - the path to your data
+- __number_of_epochs__ (int) - number of epochs
+- __verbosity__ (bool):
+    - 0 = non-verbose
+    - 1 = verbose 
